@@ -1,16 +1,35 @@
-# React + Vite
+# 📷 Gallery App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple image gallery built with **React.js**, **Axios**, and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+The application fetches images from the Picsum API and displays them in a responsive gallery layout. Users can browse different pages of images using the **Previous** and **Next** buttons. Each image includes the author's name and links to the original image page.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+* Fetch images from the Picsum API
+* Display image author names
+* Previous and Next page navigation
+* Loading message while images are being fetched
+* Responsive gallery layout
+* Built using React Hooks (`useState` and `useEffect`)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+* React.js
+* JavaScript (ES6)
+* Axios
+* Tailwind CSS
+* Picsum API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation
+
+```bash
+git clone https://github.com/sumedh22kar/Gallery_app.git
+cd Gallery_app
+npm install
+npm run dev
+```
+
+## Author
+
+**Sumedh Baviskar**
